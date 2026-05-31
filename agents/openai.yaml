@@ -1,0 +1,7 @@
+interface:
+  display_name: "Web UI Autotest Generator"
+  short_description: "Generate Playwright UI tests from web source code"
+  default_prompt: "Use $web-ui-autotest-generator to analyze this web project and generate maintainable Playwright UI tests with coverage reports."
+
+policy:
+  allow_implicit_invocation: true
